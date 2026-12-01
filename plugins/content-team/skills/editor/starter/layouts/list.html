@@ -1,8 +1,22 @@
-<!-- list: a title and numbered rows. fields: title, items (list of text, **bold** lead-ins work), kicker? -->
-<section class="slide l-list">
-  <header class="folio" data-if="kicker" data-anim="fade" data-at="0.05"><span class="kicker">{{kicker}}</span></header>
-  <h2 class="title" data-anim="rise" data-at="0.15">{{title}}</h2>
-  <ol class="rows">{{list:items}}
-    <li class="row" data-each data-anim="rise" data-at="0.45" data-stagger="0.14"><span class="n" data-decor></span><span class="t">{{.}}</span></li>
-  </ol>
+<!-- list: Pixel-Pal x HyperEdit numbered list slide.
+     fields: num?, kicker?, title, items, mascot?, bubble?, tip? -->
+<section class="slide l-list paper">
+  <header class="pp-top" data-anim="fade" data-at="0.05">
+    <span class="pp-chip"><b class="pp-num" data-if="num">{{num}}</b><span class="pp-lbl" data-if="kicker">{{kicker}}</span></span>
+  </header>
+  <h2 class="title" data-fit="2" data-fit-min="52" data-anim="rise" data-at="0.14">{{title}}</h2>
+  <div class="he-card list-card" data-anim="rise" data-at="0.3">
+    <ol class="apply-list">{{list:items}}
+      <li data-each data-anim="rise" data-at="0.4" data-stagger="0.1"><span class="step-badge" data-decor></span><span class="step-txt">{{.}}</span></li>
+    </ol>
+  </div>
+  <div class="pal-stage pal-stage-compact" data-if="mascot">
+    <figure class="pal-fig" data-anim="pop" data-at="0.6"><img src="{{img:mascot}}" alt=""></figure>
+    <div class="bubble" data-if="bubble" data-anim="rise" data-at="0.72">{{bubble}}</div>
+  </div>
+  <footer class="tip-box" data-if="tip" data-anim="fade" data-at="0.85">
+    <span class="tip-spark" data-decor>&#10035;</span>
+    <span class="tip-txt">{{tip}}</span>
+  </footer>
+  <div class="edge-nav" data-decor aria-hidden="true"><span>&#8250;</span></div>
 </section>

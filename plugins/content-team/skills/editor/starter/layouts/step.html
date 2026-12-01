@@ -1,0 +1,46 @@
+<!-- step: Pixel-Pal x HyperEdit teaching/action slide (ivory drafting paper, clay serif block,
+     white action card with clay selection frame, 8-bit mascot + speech bubble, bottom tip-box).
+     fields: num ("02"), label ("THE SETUP"), title (*phrase* gets clay serif block), body?,
+     card_title?, items? (list of apply steps), code? (prompt/command block), mascot?, bubble?, tip? -->
+<section class="slide l-step paper">
+  <header class="pp-top" data-anim="fade" data-at="0.05">
+    <span class="pp-chip"><b class="pp-num">{{num}}</b><span class="pp-lbl">{{label}}</span></span>
+  </header>
+  <h2 class="title" data-fit="3" data-fit-min="52" data-anim="rise" data-at="0.14">{{title}}</h2>
+  <div class="body" data-if="body" data-anim="rise" data-at="0.3">{{body}}</div>
+
+  <div class="he-card selected" data-if="items" data-allow-overflow data-anim="rise" data-at="0.42">
+    <i class="h h-tl" data-decor></i><i class="h h-tr" data-decor></i><i class="h h-bl" data-decor></i><i class="h h-br" data-decor></i>
+    <div class="he-bar" data-if="card_title">
+      <span class="he-dots" data-decor><i></i><i></i><i></i></span>
+      <span class="he-bar-title">{{card_title}}</span>
+    </div>
+    <ol class="apply-list">{{list:items}}
+      <li data-each data-anim="rise" data-at="0.5" data-stagger="0.1"><span class="step-badge" data-decor></span><span class="step-txt">{{.}}</span></li>
+    </ol>
+  </div>
+
+  <div class="he-card selected code-card" data-if="code" data-allow-overflow data-anim="rise" data-at="0.44">
+    <i class="h h-tl" data-decor></i><i class="h h-tr" data-decor></i><i class="h h-bl" data-decor></i><i class="h h-br" data-decor></i>
+    <div class="he-bar" data-if="card_title">
+      <span class="he-dots" data-decor><i></i><i></i><i></i></span>
+      <span class="he-bar-title">{{card_title}}</span>
+    </div>
+    <div class="code-body">{{code}}</div>
+    <div class="claude-cursor" data-decor aria-hidden="true">
+      <svg width="34" height="38" viewBox="0 0 58 66"><path d="M7 5 L7 49 L19.5 38.5 L27.5 57 L36 53.4 L28 35.2 L44 35.2 Z" fill="#D97757" stroke="#fff" stroke-width="5" stroke-linejoin="round"/></svg>
+      <span>Claude</span>
+    </div>
+  </div>
+
+  <div class="pal-stage" data-if="mascot">
+    <figure class="pal-fig" data-anim="pop" data-at="0.55"><img src="{{img:mascot}}" alt=""></figure>
+    <div class="bubble" data-if="bubble" data-anim="rise" data-at="0.7">{{bubble}}</div>
+  </div>
+
+  <footer class="tip-box" data-if="tip" data-anim="fade" data-at="0.85">
+    <span class="tip-spark" data-decor>&#10035;</span>
+    <span class="tip-txt">{{tip}}</span>
+  </footer>
+  <div class="edge-nav" data-decor aria-hidden="true"><span>&#8250;</span></div>
+</section>

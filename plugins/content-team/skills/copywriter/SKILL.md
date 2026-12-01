@@ -54,10 +54,11 @@ the full alignment: what's on screen, what's said (for video), what the text say
 - Every slide must earn the next swipe: end on something that makes the next slide feel necessary
   (a number that needs a reason, a step 2 of 5, a "here's the catch").
 - Specific beats general on every slide: a real number, name, tool, before/after, or example from facts.md.
-- Second to last slide: the payoff or the summary they'll screenshot.
-- Last slide: the CTA from brand.md Offer, one action only.
+- Second to last slide: the payoff or the step-by-step recipe they'll screenshot and apply right away.
+- **Last slide (`agent-cta`, MANDATORY):** ALWAYS end with the two-way handoff: (1) **"Send this to your agent"** with a concrete one-sentence prompt they can hand to Claude Code / Codex to build or apply it, AND (2) **"Comment `<KEYWORD>` to get the guide"** with what they get when they comment.
+- Make every interior slide **cute, approachable, and immediately applicable**: plain steps a reader can actually copy and run, plus a short playful speech bubble for the 8-bit Pixel-Pal mascot and a one-line bottom tip-box.
 - 5-9 slides unless brand.md says otherwise.
-- Mark the accent word in a title with `*word*` (the Editor renders it in the accent colour). One accent per title.
+- Mark the key emphasis word or short phrase in a title with `*word*` (the Editor renders it in the HyperEdit filled clay `#D97757` Source Serif 4 Bold block). One accent block per title.
 
 ## Step 5: Short-form script (when the format includes a reel)
 

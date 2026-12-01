@@ -1,0 +1,39 @@
+<!-- agent-cta: Mandatory final slide for Samin's Pixel-Pal x HyperEdit carousels:
+     "Send this to your agent + Comment <KEYWORD> to get the guide".
+     fields: num?, label?, title (*word* gets clay serif block), agent_prompt (what to tell your AI agent),
+     keyword (comment trigger word), offer (what they get when they comment), mascot?, bubble?, follow? -->
+<section class="slide l-agent-cta paper">
+  <header class="pp-top" data-anim="fade" data-at="0.05">
+    <span class="pp-chip"><b class="pp-num" data-if="num">{{num}}</b><span class="pp-lbl" data-if="label">{{label}}</span><span class="pp-lbl" data-if-not="label">STEAL THIS</span></span>
+  </header>
+  <h2 class="title" data-fit="2" data-fit-min="58" data-anim="rise" data-at="0.14">{{title}}</h2>
+
+  <div class="he-card selected agent-card" data-allow-overflow data-anim="rise" data-at="0.32">
+    <i class="h h-tl" data-decor></i><i class="h h-tr" data-decor></i><i class="h h-bl" data-decor></i><i class="h h-br" data-decor></i>
+    <div class="he-bar">
+      <span class="he-dots" data-decor><i></i><i></i><i></i></span>
+      <span class="he-bar-title">Option 1 · Send to your AI agent</span>
+    </div>
+    <p class="agent-prompt">{{agent_prompt}}</p>
+  </div>
+
+  <div class="cta-banner" data-allow-overflow data-anim="pop" data-at="0.52">
+    <div class="cta-kicker">Option 2 · Get the full guide free</div>
+    <div class="cta-row">
+      <span class="cta-prefix">Comment</span>
+      <span class="cta-kw" data-fit="1" data-fit-min="38">{{keyword}}</span>
+    </div>
+    <p class="cta-offer">{{offer}}</p>
+    <div class="claude-cursor cta-cursor" data-decor aria-hidden="true">
+      <svg width="34" height="38" viewBox="0 0 58 66"><path d="M7 5 L7 49 L19.5 38.5 L27.5 57 L36 53.4 L28 35.2 L44 35.2 Z" fill="#D97757" stroke="#fff" stroke-width="5" stroke-linejoin="round"/></svg>
+      <span>Claude</span>
+    </div>
+  </div>
+
+  <div class="pal-stage pal-stage-compact" data-if="mascot">
+    <figure class="pal-fig" data-anim="pop" data-at="0.65"><img src="{{img:mascot}}" alt=""></figure>
+    <div class="bubble" data-if="bubble" data-anim="rise" data-at="0.78">{{bubble}}</div>
+  </div>
+
+  <footer class="agent-follow" data-if="follow" data-anim="fade" data-at="0.9">{{follow}}</footer>
+</section>

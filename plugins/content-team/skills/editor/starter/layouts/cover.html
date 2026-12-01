@@ -1,15 +1,29 @@
-<!-- cover: kicker, big title, optional sub line, optional bg image (top half, full bleed).
-     fields: kicker, title, sub?, bg?, swipe? (defaults to "Swipe") -->
+<!-- cover: Dark scroll-stopping Pixel-Pal x HyperEdit cover.
+     fields: kicker?, title (*phrase* gets the filled clay Source Serif block), sub?, mascot? (8-bit pal png/svg), credit? -->
 <section class="slide l-cover">
-  <figure class="cover-media" data-if="bg"><img src="{{img:bg}}" alt="" data-anim="fade" data-at="0" data-dur="0.8"></figure>
-  <header class="folio" data-anim="fade" data-at="0.1">
-    <span class="kicker">{{kicker}}</span>
-    <i class="dot" data-decor></i>
+  <div class="cover-stars" data-decor aria-hidden="true"></div>
+  <header class="cover-top" data-anim="fade" data-at="0.08">
+    <span class="cover-chip" data-if="kicker"><i class="chip-dot" data-decor></i>{{kicker}}</span>
+    <span class="cover-handle" data-if="credit">{{credit}}</span>
   </header>
-  <h1 class="title" data-anim="rise" data-at="0.25" data-dur="0.8">{{title}}</h1>
-  <p class="sub" data-if="sub" data-anim="rise" data-at="0.6">{{sub}}</p>
-  <footer class="swipe" data-anim="fade" data-at="1.1">
-    <span data-if="swipe">{{swipe}}</span><span data-if-not="swipe">Swipe</span>
-    <i class="arrow" data-decor data-anim="grow" data-at="1.2" data-dur="0.5"></i>
-  </footer>
+  <div class="cover-hero">
+    <h1 class="title" data-fit="4" data-fit-min="74" data-anim="rise" data-at="0.2" data-dur="0.7">{{title}}</h1>
+    <svg class="scribble" viewBox="0 0 380 28" width="380" height="28" fill="none" data-decor data-anim="wipe" data-at="0.55" data-dur="0.5">
+      <path d="M6 12 C 92 4, 240 6, 372 10" stroke="#F5F2ED" stroke-width="5" stroke-linecap="round"/>
+      <path d="M22 22 C 130 16, 260 17, 354 20" stroke="#D97757" stroke-width="4.5" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <div class="cover-stage">
+    <div class="cover-cue" data-if="sub" data-anim="rise" data-at="0.7">
+      <p class="sub">{{sub}}</p>
+      <svg class="cue-arrow" viewBox="0 0 180 78" width="180" height="78" fill="none" data-decor>
+        <path d="M12 14 C 58 58, 114 66, 166 44" stroke="#F5F2ED" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M148 33 L 169 43 L 154 61" stroke="#F5F2ED" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <figure class="cover-mascot" data-if="mascot" data-anim="pop" data-at="0.5" data-dur="0.6">
+      <img src="{{img:mascot}}" alt="">
+    </figure>
+  </div>
+  <div class="edge-nav edge-nav-dark" data-decor aria-hidden="true"><span>&#8250;</span></div>
 </section>

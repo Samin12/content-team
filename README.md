@@ -1,8 +1,12 @@
 <div align="center">
 
-# Content Team
+# Content Team (Samin's Pixel-Pal × HyperEdit Fork)
 
-**A five-role content team for Claude Code that makes posts from what you actually know.**
+**A five-role content team for Claude Code — forked from `cth9191/content-team` and upgraded with Samin's Pixel-Pal 8-bit mascot system (`Samin12/pixel-pal-carousel`) and locked HyperEdit Reels look (`Samin12/hyperedit-reels`).**
+
+- **Fonts & Canvas:** `Source Serif 4 Bold` (filled clay `#D97757` highlight blocks + hero cover) + `Schibsted Grotesk` on ivory drafting paper (`#EFEDE5` with 36px/180px grid), white floating cards with clay selection handles + `Claude` cursor tag.
+- **Cute 8-Bit Claude Pixel-Pal Mascots:** 8 transparent pixel-art poses (`plugins/content-team/skills/editor/starter/mascots/pal-*.png`) with speech bubbles guiding readers slide-by-slide.
+- **Actionable + Mandatory Final CTA:** Easy-to-follow step cards, pale-clay tip-boxes, and an `agent-cta` closing slide ("Send this to your agent + Comment `<KEYWORD>` to get the guide").
 
 Research finds what's working in your niche right now. A copywriter writes in your voice. A creative director and an
 AI director work from references *you* picked. An editor renders the finished carousel. All five share one brand file.

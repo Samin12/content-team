@@ -74,6 +74,14 @@ Slides: 7
 Show the creator the plan table and the asks. When used inside /content-team:make, stop here for their OK and
 their files, then hand generated visuals to the AI Director and everything else to the Editor.
 
+## Samin's Pixel-Pal x HyperEdit Reels Look (default in this fork)
+
+This fork ships Samin's merged **Pixel-Pal × HyperEdit Reels** design system in `skills/editor/starter/`:
+- **Typography:** `Source Serif 4 Bold` (key words inside filled clay `#D97757` blocks + dark cover hero headline) + `Schibsted Grotesk` (body, chips, cards, headlines) — identical to `Samin12/hyperedit-reels`.
+- **Canvas:** Dark `#141413` hero `cover` (slide 1) with cream double-underline scribble, arrow, and cute 8-bit mascot; ivory drafting paper `#EFEDE5` with 36px/180px grid on all interior slides, floating white cards with clay selection handles + `Claude` cursor tag, pale-clay `#F9ECE6` section chips (`02`, `03`...) and tip-box footers, and edge `>` chevron nav cues.
+- **Cute 8-bit Pixel-Pal Mascot (`starter/mascots/pal-*.png`):** Put one pose per slide (`pal-chill.png`, `pal-builder.png`, `pal-swipe.png`, `pal-guide.png`, `pal-night.png`, `pal-idea.png`, `pal-agent.png`, `pal-point.png`) with a short speech bubble showing the reader around!
+- **Final slide (`agent-cta`):** Always use `agent-cta` on the last slide ("Send this to your agent" + "Comment `<KEYWORD>` to get the guide") with `pal-agent.png`.
+
 ## Rules
 - Stay inside the Look. If a post seems to need a new layout, make it in `brand/layouts/` following the contract,
   in the same style, and tell the creator a layout was added.
