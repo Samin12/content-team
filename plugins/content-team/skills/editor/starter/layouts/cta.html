@@ -1,0 +1,8 @@
+<!-- cta: the ask. fields: keyword (the comment word, one line: it shrinks to fit, never breaks),
+     offer (what they get), follow (follow line), prompt? (the verb above the keyword, defaults to "Comment") -->
+<section class="slide l-cta">
+  <p class="lead" data-anim="fade" data-at="0.1"><span data-if="prompt">{{prompt}}</span><span data-if-not="prompt">Comment</span></p>
+  <div class="kw-wrap"><span class="kw" data-fit="1" data-anim="wipe" data-at="0.3" data-dur="0.6">{{keyword}}</span></div>
+  <p class="offer" data-anim="rise" data-at="0.8">{{offer}}</p>
+  <footer class="follow" data-anim="fade" data-at="1.15"><i class="rule" data-decor></i><span>{{follow}}</span></footer>
+</section>

@@ -1,0 +1,15 @@
+<!-- cover: kicker, big title, optional sub line, optional bg image (top half, full bleed).
+     fields: kicker, title, sub?, bg?, swipe? (defaults to "Swipe") -->
+<section class="slide l-cover">
+  <figure class="cover-media" data-if="bg"><img src="{{img:bg}}" alt="" data-anim="fade" data-at="0" data-dur="0.8"></figure>
+  <header class="folio" data-anim="fade" data-at="0.1">
+    <span class="kicker">{{kicker}}</span>
+    <i class="dot" data-decor></i>
+  </header>
+  <h1 class="title" data-anim="rise" data-at="0.25" data-dur="0.8">{{title}}</h1>
+  <p class="sub" data-if="sub" data-anim="rise" data-at="0.6">{{sub}}</p>
+  <footer class="swipe" data-anim="fade" data-at="1.1">
+    <span data-if="swipe">{{swipe}}</span><span data-if-not="swipe">Swipe</span>
+    <i class="arrow" data-decor data-anim="grow" data-at="1.2" data-dur="0.5"></i>
+  </footer>
+</section>

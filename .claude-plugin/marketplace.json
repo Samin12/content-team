@@ -1,0 +1,17 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "content-team",
+  "owner": {
+    "name": "Chase AI"
+  },
+  "description": "A content team for Claude Code: research, creative direction, copy, AI visuals and an editor that renders the posts.",
+  "plugins": [
+    {
+      "name": "content-team",
+      "source": "./plugins/content-team",
+      "description": "Five roles that share one brand file: Research finds what's working in your niche, the Creative Director and AI Director work from references you pick, the Copywriter writes hooks and slides from your real material, and the Editor renders carousels or video slides.",
+      "keywords": ["content", "carousel", "instagram", "copywriting", "research", "hyperframes"],
+      "category": "productivity"
+    }
+  ]
+}

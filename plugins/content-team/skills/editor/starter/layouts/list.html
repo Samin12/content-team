@@ -1,0 +1,8 @@
+<!-- list: a title and numbered rows. fields: title, items (list of text, **bold** lead-ins work), kicker? -->
+<section class="slide l-list">
+  <header class="folio" data-if="kicker" data-anim="fade" data-at="0.05"><span class="kicker">{{kicker}}</span></header>
+  <h2 class="title" data-anim="rise" data-at="0.15">{{title}}</h2>
+  <ol class="rows">{{list:items}}
+    <li class="row" data-each data-anim="rise" data-at="0.45" data-stagger="0.14"><span class="n" data-decor></span><span class="t">{{.}}</span></li>
+  </ol>
+</section>

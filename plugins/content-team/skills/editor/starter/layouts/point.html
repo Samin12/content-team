@@ -1,0 +1,16 @@
+<!-- point: one idea. fields: num ("1/5"), title, body, and optionally ONE of
+     image (a chart, screenshot or photo, shown whole on a mat) or items (a short list in a card). -->
+<section class="slide l-point">
+  <header class="folio">
+    <span class="num" data-anim="pop" data-at="0.05">{{num}}</span>
+    <i class="rule" data-decor data-anim="grow" data-at="0.15" data-dur="0.7"></i>
+  </header>
+  <h2 class="title" data-anim="rise" data-at="0.2">{{title}}</h2>
+  <div class="body" data-anim="rise" data-at="0.45">{{body}}</div>
+  <figure class="media" data-if="image" data-anim="wipe" data-at="0.75" data-dur="0.8"><img src="{{img:image}}" alt=""></figure>
+  <div class="card" data-if="items" data-anim="fade" data-at="0.7" data-dur="0.4">
+    <ul class="items">{{list:items}}
+      <li data-each data-anim="rise" data-at="0.8" data-stagger="0.12">{{.}}</li>
+    </ul>
+  </div>
+</section>

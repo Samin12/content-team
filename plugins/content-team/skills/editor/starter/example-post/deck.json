@@ -1,0 +1,77 @@
+{
+  "size": [1080, 1350],
+  "seconds": 7,
+  "output": "stills",
+  "slides": [
+    {
+      "layout": "cover",
+      "fields": {
+        "kicker": "Research playbook",
+        "title": "Find the videos that *beat* their own channel",
+        "sub": "A ten-minute routine for spotting ideas that have already worked."
+      }
+    },
+    {
+      "layout": "point",
+      "fields": {
+        "num": "1/3",
+        "title": "Judge a video against its *own* channel",
+        "body": "50K views is nothing for a big channel and a miracle for a small one. Divide a video's views by its channel's median: that's the **outlier score**.",
+        "image": "assets/02-chart.svg"
+      }
+    },
+    {
+      "layout": "list",
+      "fields": {
+        "kicker": "2/3 · The routine",
+        "title": "Ten minutes, *every* morning",
+        "items": [
+          "**Pick five searches** your audience actually types.",
+          "**Filter to the last 30 days**, not all time.",
+          "**Score every video** against its channel's median.",
+          "**Save anything over 3x** to a swipe file.",
+          "**Take the angle**, never the script."
+        ]
+      }
+    },
+    {
+      "layout": "table",
+      "fields": {
+        "kicker": "3/3 · This week's outliers",
+        "title": "What beat its channel *this week*",
+        "cols": ["Video", "Views", "Score"],
+        "rows": [
+          { "label": "I tested every espresso grinder under $300", "value": "412K", "ratio": "8.6x" },
+          { "label": "The one setting that fixed my sour shots", "value": "188K", "ratio": "6.1x" },
+          { "label": "Why cafés skip pressurised baskets", "value": "96K", "ratio": "4.4x" },
+          { "label": "Dialling in a light roast in three shots", "value": "61K", "ratio": "3.7x" }
+        ],
+        "note": "Example data. Score = views ÷ the channel's median over its last 30 uploads."
+      }
+    },
+    {
+      "layout": "quote",
+      "fields": {
+        "quote": "Don't ask what to make. Ask what already *beat the odds*, and why.",
+        "who": "The research rule",
+        "role": "from the playbook"
+      }
+    },
+    {
+      "layout": "image",
+      "fields": {
+        "image": "assets/06-swipe-file.svg",
+        "caption": "A swipe file is a *wall of proof*: every card on it already won once.",
+        "credit": "Example swipe file"
+      }
+    },
+    {
+      "layout": "cta",
+      "fields": {
+        "keyword": "OUTLIER",
+        "offer": "and I'll send you the free outlier tracker: the sheet that does the maths for you.",
+        "follow": "Follow for one research routine a week."
+      }
+    }
+  ]
+}

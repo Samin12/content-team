@@ -1,0 +1,16 @@
+<!-- table: ranked rows with a bar. fields: title, rows (list of {label, value, ratio}),
+     cols? (3 column headings), kicker?, note? (source line). Bars are scaled to the biggest ratio. -->
+<section class="slide l-table">
+  <header class="folio" data-if="kicker" data-anim="fade" data-at="0.05"><span class="kicker">{{kicker}}</span></header>
+  <h2 class="title" data-anim="rise" data-at="0.15">{{title}}</h2>
+  <div class="table">
+    <div class="thead" data-if="cols" data-anim="fade" data-at="0.35">{{list:cols}}<span data-each>{{.}}</span></div>
+    {{list:rows}}
+    <div class="tr" data-each data-anim="rise" data-at="0.45" data-stagger="0.12">
+      <div class="label">{{.label}}<i class="bar" data-decor><b data-scale="{{.ratio}}" data-anim="grow" data-at="0.7" data-dur="0.8"></b></i></div>
+      <div class="value">{{.value}}</div>
+      <div class="ratio" data-anim="count" data-at="0.6" data-dur="0.9">{{.ratio}}</div>
+    </div>
+  </div>
+  <p class="note" data-if="note" data-anim="fade" data-at="1.3">{{note}}</p>
+</section>

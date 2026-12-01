@@ -1,0 +1,9 @@
+{
+  "name": "content-team",
+  "description": "A content team for Claude Code. Setup builds your brand file from references you pick; then Research, Copywriter, Creative Director, AI Director and Editor turn something real you made or know into finished posts.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Chase AI"
+  },
+  "keywords": ["content", "carousel", "instagram", "copywriting", "research", "hyperframes"]
+}

@@ -1,0 +1,14 @@
+<!-- statement: one big line or two, set low on the page like an editorial opener, with an optional short
+     body under it. For slides that are mostly one sentence (a turn in the story, a rule, a punchline) instead
+     of a few small lines at the top of an empty page. The title is set as large as it fits in 4 lines
+     (about 6 words stay at full size; 14 words come out smaller) and never breaks inside a word.
+     fields: title, body? (1-2 short sentences), kicker?, credit? -->
+<section class="slide l-statement">
+  <header class="folio" data-if="kicker" data-anim="fade" data-at="0.05"><span class="kicker">{{kicker}}</span></header>
+  <div class="stack">
+    <i class="rule" data-decor data-anim="grow" data-at="0.1" data-dur="0.6"></i>
+    <h2 class="title" data-fit="4" data-anim="rise" data-at="0.2" data-dur="0.8">{{title}}</h2>
+    <div class="body" data-if="body" data-anim="rise" data-at="0.6">{{body}}</div>
+  </div>
+  <p class="credit" data-if="credit" data-anim="fade" data-at="0.9">{{credit}}</p>
+</section>

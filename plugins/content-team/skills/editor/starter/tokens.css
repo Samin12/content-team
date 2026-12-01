@@ -1,0 +1,24 @@
+/* Starter design tokens: warm paper, black ink, one vermilion accent.
+   Head = Instrument Serif (display), Body = Instrument Sans. Both SIL Open Font License (fonts/OFL-*.txt).
+   Paths are relative to this file's folder (brand/). Change the values, keep the names. */
+
+@font-face { font-family: "Head"; src: url("fonts/InstrumentSerif-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Head"; src: url("fonts/InstrumentSerif-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Body"; src: url("fonts/InstrumentSans-Variable.woff2") format("woff2"); font-weight: 400 700; font-style: normal; }
+
+:root {
+  --bg: #f1ede4;          /* paper */
+  --ink: #171614;         /* text */
+  --muted: #5c574f;       /* secondary text */
+  --card: #faf8f3;        /* raised paper: cards, image mats */
+  --line: #d4ccbe;        /* hairlines */
+  --accent: #c8401c;      /* vermilion: the *accent* word, numbers, rules */
+  --accent-ink: #ffffff;  /* text on the accent */
+
+  --font-head: "Head", serif;
+  --font-body: "Body", sans-serif;
+  --font-mono: "Body", sans-serif;   /* the starter has no mono face; labels use the body face */
+
+  --pad: 80px;            /* outer margin */
+  --radius: 4px;
+}

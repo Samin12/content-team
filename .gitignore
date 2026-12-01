@@ -1,0 +1,7 @@
+# HyperFrames projects the Editor builds (safe to delete, rebuilt every render)
+**/build/
+**/.hyperframes/
+
+# The example post's out/ is kept on purpose (under 5 MB): starter/example-post/out/
+__pycache__/
+*.pyc
