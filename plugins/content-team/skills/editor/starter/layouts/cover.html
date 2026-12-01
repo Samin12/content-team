@@ -1,29 +1,36 @@
-<!-- cover: Dark scroll-stopping Pixel-Pal x HyperEdit cover.
-     fields: kicker?, title (*phrase* gets the filled clay Source Serif block), sub?, mascot? (8-bit pal png/svg), credit? -->
+<!-- cover: Full-scale Pixel-Pal dark hero cover (matches 01.png scale + Source Serif 4 Bold).
+     fields: bg (full-bleed dark cozy pixel-art scene with empty top half), line1, accent_line, line3,
+     sub (short handwritten-feel cue), kicker? -->
 <section class="slide l-cover">
-  <div class="cover-stars" data-decor aria-hidden="true"></div>
-  <header class="cover-top" data-anim="fade" data-at="0.08">
-    <span class="cover-chip" data-if="kicker"><i class="chip-dot" data-decor></i>{{kicker}}</span>
-    <span class="cover-handle" data-if="credit">{{credit}}</span>
-  </header>
+  <img class="cover-bg" src="{{img:bg}}" alt="" data-if="bg" data-anim="fade" data-at="0" data-dur="0.7">
+  <div class="cover-vignette" data-decor aria-hidden="true"></div>
   <div class="cover-hero">
-    <h1 class="title" data-fit="4" data-fit-min="74" data-anim="rise" data-at="0.2" data-dur="0.7">{{title}}</h1>
-    <svg class="scribble" viewBox="0 0 380 28" width="380" height="28" fill="none" data-decor data-anim="wipe" data-at="0.55" data-dur="0.5">
-      <path d="M6 12 C 92 4, 240 6, 372 10" stroke="#F5F2ED" stroke-width="5" stroke-linecap="round"/>
-      <path d="M22 22 C 130 16, 260 17, 354 20" stroke="#D97757" stroke-width="4.5" stroke-linecap="round"/>
+    <h1 class="cover-title" data-anim="rise" data-at="0.15" data-dur="0.7">
+      <span class="ct-1" data-fit="1" data-fit-min="84">{{line1}}</span>
+      <span class="ct-accent" data-fit="1" data-fit-min="96">{{accent_line}}</span>
+      <span class="ct-3" data-fit="1" data-fit-min="84">{{line3}}</span>
+    </h1>
+    <svg class="scribble" viewBox="0 0 540 34" width="540" height="34" fill="none" data-decor data-anim="wipe" data-at="0.5" data-dur="0.5">
+      <path d="M8 14 C 150 4, 360 5, 530 11" stroke="#F5F2ED" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M28 26 C 180 18, 390 19, 508 23" stroke="#D97757" stroke-width="5.5" stroke-linecap="round"/>
     </svg>
   </div>
-  <div class="cover-stage">
-    <div class="cover-cue" data-if="sub" data-anim="rise" data-at="0.7">
-      <p class="sub">{{sub}}</p>
-      <svg class="cue-arrow" viewBox="0 0 180 78" width="180" height="78" fill="none" data-decor>
-        <path d="M12 14 C 58 58, 114 66, 166 44" stroke="#F5F2ED" stroke-width="4.5" stroke-linecap="round"/>
-        <path d="M148 33 L 169 43 L 154 61" stroke="#F5F2ED" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </div>
-    <figure class="cover-mascot" data-if="mascot" data-anim="pop" data-at="0.5" data-dur="0.6">
-      <img src="{{img:mascot}}" alt="">
-    </figure>
+  <div class="cover-cue" data-if="sub" data-anim="rise" data-at="0.7">
+    <p class="sub">{{sub}}</p>
+    <svg class="cue-arrow" viewBox="0 0 170 110" width="170" height="110" fill="none" data-decor>
+      <path d="M12 16 C 72 20, 118 48, 124 98" stroke="#F5F2ED" stroke-width="6" stroke-linecap="round"/>
+      <path d="M104 82 L 125 101 L 143 80" stroke="#F5F2ED" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <div class="ig-bar ig-bar-dark" data-decor>
+    <span class="ig-left">
+      <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>
+      <span data-if="handle">{{handle}}</span><span data-if-not="handle">@samin_yasar12</span>
+    </span>
+    <span class="ig-right">
+      <em>save for later</em>
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h12a1 1 0 0 1 1 1v16.5l-7-4.4-7 4.4V4.5a1 1 0 0 1 1-1z"/></svg>
+    </span>
   </div>
   <div class="edge-nav edge-nav-dark" data-decor aria-hidden="true"><span>&#8250;</span></div>
 </section>
