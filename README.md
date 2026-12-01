@@ -9,9 +9,7 @@ AI director work from references *you* picked. An editor renders the finished ca
 
 [Get started](GETTING-STARTED.md) · [How it works](#how-it-works) · [The five roles](#the-five-roles) · [Research](#research-with-or-without-api-keys) · [Files](plugins/content-team/CONTRACTS.md)
 
-<img src="plugins/content-team/skills/editor/starter/example-post/out/contact.jpg" alt="Seven carousel slides rendered by the Editor from the starter layouts" width="860">
-
-<sub>The example post the Editor renders out of the box, before you've customised anything.</sub>
+<img src="docs/content-team.png" alt="The five roles: Research, Copywriter, Creative Director, AI Director and Editor, in order from your notes to a finished post, all reading one brand file" width="900">
 
 </div>
 
